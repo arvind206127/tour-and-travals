@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelCab India — Pan India Cab &amp; Tour Travel Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M4 26L14 10L22 22L28 14L36 26H4Z" fill="#0d4357"/>
+          <path d="M12 26L19 15L26 26H12Z" fill="#f97316"/>
+          <path d="M3 29C12 27 28 27 37 29" stroke="#f97316" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span>TravelCab<span class="logo-sub">India</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <div class="nav-item"><a href="index.html" class="nav-link active">Home</a></div>
+        <div class="nav-item">
+          <a href="fleet.html" class="nav-link">Cabs ▾</a>
+          <div class="dropdown-menu">
+            <a href="services.html">🚕 All Cab Services</a>
+            <a href="fleet.html">🚗 Our Cab Fleet</a>
+            <a href="book.html">⚡ Instant Cab Booking</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="packages.html" class="nav-link">Tours ▾</a>
+          <div class="dropdown-menu">
+            <a href="packages.html">🏔️ Holiday Packages</a>
+            <a href="destinations.html">📍 Top Destinations</a>
+            <a href="services.html">🏛️ Custom Tour Plans</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="destinations.html" class="nav-link">Destinations</a></div>
+        <div class="nav-item"><a href="packages.html" class="nav-link">Packages</a></div>
+        <div class="nav-item"><a href="about.html" class="nav-link">About</a></div>
+        <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-outline btn-pill btn-sm" data-open-login>👤 Login</a>
+        <a href="book.html" class="btn btn-primary btn-pill btn-sm">📅 Book Now</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section (Auto Multi-Image Slideshow) -->
+  <section class="hero">
+    <div class="hero-slideshow" aria-hidden="true">
+      <div class="hero-slide active" style="background-image: url('images/hero-bg.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/hero-airport-kerb.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/cab-services.webp');"></div>
+      <div class="hero-slide" style="background-image: url('images/service-tour.jpg');"></div>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-content" style="max-width: 600px;">
+        <div class="hero-pill">✨ India's #1 Rated Pan-India Cab &amp; Tour Service</div>
+        <h1>
+          Pan India<br />Cab &amp; Tour
+          <span>Travel Service</span>
+        </h1>
+        <p>Book Cabs, Outstation Trips, Airport Transfers and Customized Tour Packages Across India with verified chauffeurs and zero hidden charges.</p>
+
+        <div class="hero-ctas">
+          <a href="book.html" class="btn btn-primary btn-pill btn-lg">Book a Cab Now →</a>
+          <a href="packages.html" class="btn btn-outline btn-pill btn-lg" style="background: rgba(255,255,255,0.14); color: #fff; border-color: rgba(255,255,255,0.4);">Explore Tours</a>
+        </div>
+
+        <div class="hero-badges">
+          <div class="hero-badge">
+            <div class="hero-badge-icon">📍</div>
+            <div class="hero-badge-text">
+              <strong>500+ Cities</strong>
+              <span>Pan India</span>
+            </div>
+          </div>
+          <div class="hero-badge">
+            <div class="hero-badge-icon">🛡️</div>
+            <div class="hero-badge-text">
+              <strong>Verified</strong>
+              <span>Drivers</span>
+            </div>
+          </div>
+          <div class="hero-badge">
+            <div class="hero-badge-icon">🎧</div>
+            <div class="hero-badge-text">
+              <strong>24×7</strong>
+              <span>Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-dots" aria-label="Hero Slide Controls">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+    </div>
+  </section>
+
+  <!-- Floating Booking Widget -->
+  <section class="booking-widget-wrap">
+    <div class="container">
+      <div class="booking-widget">
+        <div class="widget-tabs" role="tablist">
+          <button type="button" class="widget-tab active" data-service="Book a Cab">🚕 Book a Cab</button>
+          <button type="button" class="widget-tab" data-service="Outstation">🛣️ Outstation</button>
+          <button type="button" class="widget-tab" data-service="Airport Transfer">✈️ Airport Transfer</button>
+          <button type="button" class="widget-tab" data-service="Tour Package">🏔️ Tour Package</button>
+          <button type="button" class="widget-tab" data-service="Corporate">💼 Corporate</button>
+        </div>
+
+        <form class="widget-form" id="home-booking-form">
+          <div class="form-group">
+            <label for="home-pickup">Pickup Location</label>
+            <div class="input-icon-wrap">
+              <span class="icon">📍</span>
+              <input type="text" id="home-pickup" class="form-control" placeholder="Enter city or area" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="home-drop" id="home-drop-label">Drop Location</label>
+            <div class="input-icon-wrap">
+              <span class="icon">📍</span>
+              <input type="text" id="home-drop" class="form-control" placeholder="Enter city or area" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="home-date">Journey Date</label>
+            <div class="input-icon-wrap">
+              <span class="icon">📅</span>
+              <input type="date" id="home-date" class="form-control" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg">🔍 Search Cabs</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="hero-dots" aria-label="Hero Slide Controls">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 5"></button>
+    </div>
+  </section>
+
+  <!-- Trust Highlights Strip -->
+  <section class="trust-strip">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-icon">🚖</div>
+          <div>
+            <h4>Pan India Coverage</h4>
+            <p>500+ Cities &amp; Towns</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">🏷️</div>
+          <div>
+            <h4>Best &amp; Transparent</h4>
+            <p>Zero Hidden Pricing</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">🧑‍✈️</div>
+          <div>
+            <h4>Safe &amp; Verified</h4>
+            <p>Background-Checked Drivers</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">📞</div>
+          <div>
+            <h4>24×7 Customer</h4>
+            <p>Dedicated Live Support</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-dots" aria-label="Hero Slide Controls">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 5"></button>
+    </div>
+  </section>
+
+  <!-- Our Cab Services -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title-decorated">Our Cab Services</h2>
+        <p>Reliable, clean, and comfortable rides tailored for every journey across India</p>
+      </div>
+
+      <div class="services-4-grid">
+        <a href="book.html?service=Local+City+Cab" class="cab-service-card">
+          <div class="cab-service-img">
+            <img src="images/Cabs-For-Local-Sightseeing.webp" alt="Local City Cab" />
+          </div>
+          <div class="cab-service-body">
+            <div class="cab-service-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+              </svg>
+            </div>
+            <div class="cab-service-row">
+              <div>
+                <h3>Local City Cab</h3>
+                <p>Travel within<br />your city</p>
+              </div>
+              <span class="arrow-circle">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="book.html?service=Outstation+Cab" class="cab-service-card">
+          <div class="cab-service-img">
+            <img src="images/cab-services.webp" alt="Outstation Cab" />
+          </div>
+          <div class="cab-service-body">
+            <div class="cab-service-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+              </svg>
+            </div>
+            <div class="cab-service-row">
+              <div>
+                <h3>Outstation Cab</h3>
+                <p>Comfortable rides<br />to nearby cities</p>
+              </div>
+              <span class="arrow-circle">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="book.html?service=Airport+Transfer" class="cab-service-card">
+          <div class="cab-service-img">
+            <img src="images/hirasarairporttaxi.webp" alt="Airport Transfer" />
+          </div>
+          <div class="cab-service-body">
+            <div class="cab-service-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+              </svg>
+            </div>
+            <div class="cab-service-row">
+              <div>
+                <h3>Airport Transfer</h3>
+                <p>On-time pickup &amp; drop<br />at all major airports</p>
+              </div>
+              <span class="arrow-circle">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="packages.html" class="cab-service-card">
+          <div class="cab-service-img">
+            <img src="images/images (3).jpg" alt="Tour and Travel" />
+          </div>
+          <div class="cab-service-body">
+            <div class="cab-service-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14 6l-3.75 5 2.85 3.8-1.6 1.2C9.81 13.75 7 10 7 10l-6 8h22L14 6z"/>
+              </svg>
+            </div>
+            <div class="cab-service-row">
+              <div>
+                <h3>Tour &amp; Travel</h3>
+                <p>Customized tour<br />packages across India</p>
+              </div>
+              <span class="arrow-circle">→</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-dots" aria-label="Hero Slide Controls">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 5"></button>
+    </div>
+  </section>
+
+  <!-- Explore Incredible India CTA Banner -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-banner-content">
+          <h2>
+            Explore Incredible India
+            <span>with TravelCab India</span>
+          </h2>
+          <a href="packages.html" class="btn btn-primary btn-pill btn-lg">Plan Your Trip Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-dots" aria-label="Hero Slide Controls">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 5"></button>
+    </div>
+  </section>
+
+  <!-- Popular Destinations -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="destinations-header">
+        <div>
+          <h2>Popular Destinations</h2>
+          <p>Explore India's most loved travel destinations</p>
+        </div>
+        <a href="destinations.html" class="view-all-link">View All →</a>
+      </div>
+
+      <div class="dest-carousel-wrap">
+        <button type="button" class="dest-carousel-btn prev" id="dest-prev" aria-label="Previous Destinations">‹</button>
+        <div class="dest-grid-6" id="dest-carousel-grid">
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (6).jpg" alt="Delhi" /></div>
+            <div class="dest-card-overlay"><h4>Delhi</h4><span>500+ Cabs • Capital</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (7).jpg" alt="Agra" /></div>
+            <div class="dest-card-overlay"><h4>Agra</h4><span>Taj Mahal Tours</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (8).jpg" alt="Jaipur" /></div>
+            <div class="dest-card-overlay"><h4>Jaipur</h4><span>Pink City Cabs</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (9).jpg" alt="Varanasi" /></div>
+            <div class="dest-card-overlay"><h4>Varanasi</h4><span>Kashi &amp; Ghats</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (10).jpg" alt="Rishikesh" /></div>
+            <div class="dest-card-overlay"><h4>Rishikesh</h4><span>Ganga &amp; Adventure</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (11).jpg" alt="Manali" /></div>
+            <div class="dest-card-overlay"><h4>Manali</h4><span>Himachal Hills</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (12).jpg" alt="Udaipur" /></div>
+            <div class="dest-card-overlay"><h4>Udaipur</h4><span>City of Lakes</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (13).jpg" alt="Shimla" /></div>
+            <div class="dest-card-overlay"><h4>Shimla</h4><span>Queen of Hills</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (14).jpg" alt="Goa" /></div>
+            <div class="dest-card-overlay"><h4>Goa</h4><span>Beaches &amp; Cabs</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (15).jpg" alt="Kerala" /></div>
+            <div class="dest-card-overlay"><h4>Kerala</h4><span>Backwaters</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (16).jpg" alt="Kashmir" /></div>
+            <div class="dest-card-overlay"><h4>Kashmir</h4><span>Srinagar &amp; Gulmarg</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (17).jpg" alt="Amritsar" /></div>
+            <div class="dest-card-overlay"><h4>Amritsar</h4><span>Golden Temple</span></div>
+          </a>
+          <a href="destinations.html" class="dest-card">
+            <div class="dest-card-img"><img src="images/images (18).jpg" alt="Haridwar" /></div>
+            <div class="dest-card-overlay"><h4>Haridwar</h4><span>Spiritual Gateway</span></div>
+          </a>
+        </div>
+        <button type="button" class="dest-carousel-btn next" id="dest-next" aria-label="Next Destinations">›</button>
+      </div>
+    </div>
+
+    <div class="hero-dots" aria-label="Hero Slide Controls">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 5"></button>
+    </div>
+  </section>
+
+  <!-- Featured Tour Packages Preview -->
+  <section class="section">
+    <div class="container">
+      <div class="destinations-header">
+        <div>
+          <h2>Top Tour Packages</h2>
+          <p>Curated holiday itineraries with cab, stays &amp; sightseeing</p>
+        </div>
+        <a href="packages.html" class="view-all-link">Explore All Packages →</a>
+      </div>
+
+      <div class="grid-3">
+        <div class="package-card">
+          <div class="package-img">
+            <span class="package-badge">Family</span>
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=700&q=80" alt="Golden Triangle" />
+          </div>
+          <div class="package-body">
+            <h3>Golden Triangle</h3>
+            <p class="package-route">Delhi • Agra • Jaipur</p>
+            <p class="package-duration">4 Days / 3 Nights</p>
+            <div class="package-footer">
+              <div class="package-price">₹14,999 <span>per person</span></div>
+              <button type="button" class="btn btn-primary btn-sm" data-package-btn
+                data-title="Golden Triangle Tour"
+                data-route="Delhi • Agra • Jaipur (4 Days / 3 Nights)"
+                data-price="₹14,999"
+                data-desc="Private AC Sedan/SUV, 3-star hotel stays with breakfast, Taj Mahal &amp; Amber Fort sightseeing, and all toll/parking charges.">
+                View Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <div class="package-img">
+            <span class="package-badge">Adventure</span>
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=700&q=80" alt="Himachal Getaway" />
+          </div>
+          <div class="package-body">
+            <h3>Himachal Getaway</h3>
+            <p class="package-route">Shimla • Manali</p>
+            <p class="package-duration">5 Days / 4 Nights</p>
+            <div class="package-footer">
+              <div class="package-price">₹21,999 <span>per person</span></div>
+              <button type="button" class="btn btn-primary btn-sm" data-package-btn
+                data-title="Himachal Getaway"
+                data-route="Shimla • Kufri • Solang Valley • Manali (5 Days / 4 Nights)"
+                data-price="₹21,999"
+                data-desc="Delhi/Chandigarh pickup &amp; drop in mountain-expert cab, Mall Road &amp; Atal Tunnel excursion, and scenic resort stays.">
+                View Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <div class="package-img">
+            <span class="package-badge">Honeymoon</span>
+            <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=700&q=80" alt="Kashmir Tour" />
+          </div>
+          <div class="package-body">
+            <h3>Kashmir Tour</h3>
+            <p class="package-route">Srinagar • Gulmarg</p>
+            <p class="package-duration">6 Days / 5 Nights</p>
+            <div class="package-footer">
+              <div class="package-price">₹28,999 <span>per person</span></div>
+              <button type="button" class="btn btn-primary btn-sm" data-package-btn
+                data-title="Kashmir Paradise Tour"
+                data-route="Srinagar • Dal Lake • Gulmarg • Pahalgam (6 Days / 5 Nights)"
+                data-price="₹28,999"
+                data-desc="1 night Dal Lake Shikara &amp; Houseboat stay, Gulmarg Gondola transfer, Pahalgam sightseeing, and dedicated private cab.">
+                View Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <div class="package-img">
+            <span class="package-badge">Heritage</span>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/07/Taj_Lake_Palace_Udaipur_from_City_Palace.jpg" alt="Royal Rajasthan" />
+          </div>
+          <div class="package-body">
+            <h3>Royal Rajasthan</h3>
+            <p class="package-route">Jaipur • Udaipur • Jodhpur</p>
+            <p class="package-duration">6 Days / 5 Nights</p>
+            <div class="package-footer">
+              <div class="package-price">₹26,499 <span>per person</span></div>
+              <button type="button" class="btn btn-primary btn-sm" data-package-btn
+                data-title="Royal Rajasthan Heritage Tour"
+                data-route="Jaipur • Udaipur • Jodhpur (6 Days / 5 Nights)"
+                data-price="₹26,499"
+                data-desc="Explore City Palace Udaipur, Lake Pichola boat ride, Mehrangarh Fort Jodhpur, and Hawa Mahal with private AC cab &amp; heritage stays.">
+                View Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <div class="package-img">
+            <span class="package-badge">Spiritual</span>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Chet_Singh_Ghat_in_Varanasi.jpg" alt="Kashi &amp; Ayodhya Yatra" />
+          </div>
+          <div class="package-body">
+            <h3>Kashi &amp; Ayodhya Yatra</h3>
+            <p class="package-route">Varanasi • Prayagraj • Ayodhya</p>
+            <p class="package-duration">4 Days / 3 Nights</p>
+            <div class="package-footer">
+              <div class="package-price">₹16,499 <span>per person</span></div>
+              <button type="button" class="btn btn-primary btn-sm" data-package-btn
+                data-title="Kashi &amp; Ayodhya Yatra"
+                data-route="Varanasi • Prayagraj • Ayodhya (4 Days / 3 Nights)"
+                data-price="₹16,499"
+                data-desc="Evening Ganga Aarti, Kashi Vishwanath Darshan, Triveni Sangam, and Ram Janmabhoomi temple visit with comfortable Innova/Sedan.">
+                View Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="package-card">
+          <div class="package-img">
+            <span class="package-badge">Nature</span>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg" alt="Uttarakhand Retreat" />
+          </div>
+          <div class="package-body">
+            <h3>Uttarakhand Retreat</h3>
+            <p class="package-route">Haridwar • Rishikesh • Mussoorie</p>
+            <p class="package-duration">4 Days / 3 Nights</p>
+            <div class="package-footer">
+              <div class="package-price">₹15,999 <span>per person</span></div>
+              <button type="button" class="btn btn-primary btn-sm" data-package-btn
+                data-title="Uttarakhand Retreat"
+                data-route="Haridwar • Rishikesh • Mussoorie (4 Days / 3 Nights)"
+                data-price="₹15,999"
+                data-desc="River rafting in Rishikesh, Laxman Jhula, Ganga Aarti at Har Ki Pauri, and Kempty Falls in Mussoorie with private AC cab.">
+                View Details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-dots" aria-label="Hero Slide Controls">
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 5"></button>
+    </div>
+  </section>
+
+  <!-- Our Cab Fleet Preview -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="destinations-header">
+        <div>
+          <h2>Our Cab Fleet</h2>
+          <p>Clean, AC &amp; GPS-tracked commercial cabs for every budget &amp; group size</p>
+        </div>
+        <a href="fleet.html" class="view-all-link">View Full Fleet →</a>
+      </div>
+
+      <div class="grid-3">
+        <div class="fleet-card">
+          <div class="fleet-img">
+            <img src="images/images.jpg" alt="Hatchback Commercial Cab" />
+          </div>
+          <h3>Hatchback</h3>
+          <p class="fleet-seats">(4 Seater) • WagonR / Swift</p>
+          <div class="fleet-specs">
+            <span class="spec-tag">❄️ AC</span>
+            <span class="spec-tag">🧳 2 Bags</span>
+            <span class="spec-tag">📍 GPS</span>
+          </div>
+          <div class="fleet-footer">
+            <div class="fleet-price"><strong>₹11</strong><span>/km</span></div>
+            <a href="book.html?car=Hatchback" class="btn btn-primary btn-sm btn-pill">Book Cab</a>
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-img">
+            <img src="images/images (2).jpg" alt="Sedan Commercial Cab" />
+          </div>
+          <h3>Sedan</h3>
+          <p class="fleet-seats">(4 Seater) • Dzire / Etios</p>
+          <div class="fleet-specs">
+            <span class="spec-tag">❄️ AC</span>
+            <span class="spec-tag">🧳 3 Bags</span>
+            <span class="spec-tag">🎵 Music</span>
+          </div>
+          <div class="fleet-footer">
+            <div class="fleet-price"><strong>₹13</strong><span>/km</span></div>
+            <a href="book.html?car=Sedan" class="btn btn-primary btn-sm btn-pill">Book Cab</a>
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-img">
+            <img src="images/images (4).jpg" alt="SUV Commercial Cab" />
+          </div>
+          <h3>SUV</h3>
+          <p class="fleet-seats">(6-7 Seater) • Ertiga / Marazzo</p>
+          <div class="fleet-specs">
+            <span class="spec-tag">❄️ Dual AC</span>
+            <span class="spec-tag">🧳 5 Bags</span>
+            <span class="spec-tag">🔌 USB</span>
+          </div>
+          <div class="fleet-footer">
+            <div class="fleet-price"><strong>₹16</strong><span>/km</span></div>
+            <a href="book.html?car=SUV" class="btn btn-primary btn-sm btn-pill">Book Cab</a>
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-img">
+            <img src="images/images (3).jpg" alt="Innova Crysta Cab" />
+          </div>
+          <h3>Innova Crysta</h3>
+          <p class="fleet-seats">(6-7 Seater) • Captain Seats</p>
+          <div class="fleet-specs">
+            <span class="spec-tag">❄️ Climate AC</span>
+            <span class="spec-tag">🧳 6 Bags</span>
+            <span class="spec-tag">⭐ Top Rated</span>
+          </div>
+          <div class="fleet-footer">
+            <div class="fleet-price"><strong>₹19</strong><span>/km</span></div>
+            <a href="book.html?car=Innova" class="btn btn-primary btn-sm btn-pill">Book Cab</a>
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-img">
+            <img src="images/images (1).jpg" alt="Tempo Traveller" />
+          </div>
+          <h3>Tempo Traveller</h3>
+          <p class="fleet-seats">(9-17 Seater) • Pushback Seats</p>
+          <div class="fleet-specs">
+            <span class="spec-tag">❄️ AC</span>
+            <span class="spec-tag">🧳 Carrier</span>
+            <span class="spec-tag">📺 LED TV</span>
+          </div>
+          <div class="fleet-footer">
+            <div class="fleet-price"><strong>₹26</strong><span>/km</span></div>
+            <a href="book.html?car=Tempo+Traveller" class="btn btn-primary btn-sm btn-pill">Book Cab</a>
+          </div>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-img">
+            <img src="images/images (5).jpg" alt="Luxury Premium Car" />
+          </div>
+          <h3>Luxury</h3>
+          <p class="fleet-seats">(Premium Car) • BMW / Mercedes</p>
+          <div class="fleet-specs">
+            <span class="spec-tag">🤵 Chauffeur</span>
+            <span class="spec-tag">🥂 VIP</span>
+            <span class="spec-tag">💍 Weddings</span>
+          </div>
+          <div class="fleet-footer">
+            <div class="fleet-price"><strong>₹45</strong><span>/km</span></div>
+            <a href="book.html?car=Luxury" class="btn btn-primary btn-sm btn-pill">Book Cab</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Outstation Routes & Fares -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title-decorated">Popular Outstation Routes</h2>
+        <p>Transparent one-way &amp; round-trip fares across India's busiest highways</p>
+      </div>
+
+      <div class="routes-table-wrap">
+        <table class="routes-table">
+          <thead>
+            <tr>
+              <th>Route</th>
+              <th>Distance</th>
+              <th>Est. Time</th>
+              <th>Sedan Fare</th>
+              <th>SUV / Innova</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Delhi → Agra</strong></td>
+              <td>230 km</td>
+              <td>3.5 – 4 hrs</td>
+              <td>₹2,899</td>
+              <td>₹3,999</td>
+              <td><a href="book.html?pickup=Delhi&drop=Agra" class="btn btn-primary btn-sm btn-pill">Book Now</a></td>
+            </tr>
+            <tr>
+              <td><strong>Delhi → Jaipur</strong></td>
+              <td>280 km</td>
+              <td>4.5 – 5 hrs</td>
+              <td>₹3,499</td>
+              <td>₹4,799</td>
+              <td><a href="book.html?pickup=Delhi&drop=Jaipur" class="btn btn-primary btn-sm btn-pill">Book Now</a></td>
+            </tr>
+            <tr>
+              <td><strong>Mumbai → Pune</strong></td>
+              <td>150 km</td>
+              <td>3 hrs</td>
+              <td>₹2,199</td>
+              <td>₹3,199</td>
+              <td><a href="book.html?pickup=Mumbai&drop=Pune" class="btn btn-primary btn-sm btn-pill">Book Now</a></td>
+            </tr>
+            <tr>
+              <td><strong>Bengaluru → Mysuru</strong></td>
+              <td>145 km</td>
+              <td>3 hrs</td>
+              <td>₹2,099</td>
+              <td>₹2,999</td>
+              <td><a href="book.html?pickup=Bengaluru&drop=Mysuru" class="btn btn-primary btn-sm btn-pill">Book Now</a></td>
+            </tr>
+            <tr>
+              <td><strong>Chandigarh → Manali</strong></td>
+              <td>310 km</td>
+              <td>7.5 – 8 hrs</td>
+              <td>₹4,499</td>
+              <td>₹6,299</td>
+              <td><a href="book.html?pickup=Chandigarh&drop=Manali" class="btn btn-primary btn-sm btn-pill">Book Now</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title-decorated">How It Works</h2>
+        <p>Book your cab or tour package in 3 quick, hassle-free steps</p>
+      </div>
+
+      <div class="steps-3-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3 style="margin-bottom: 8px; color: var(--primary-dark);">Choose Route &amp; Cab</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">Enter your pickup, drop location, and travel date to compare clean Hatchbacks, Sedans, SUVs &amp; Tempo Travellers.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3 style="margin-bottom: 8px; color: var(--primary-dark);">Instant Confirmation</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">Confirm your ride online with UPI, Card, or Cash on Ride. Receive driver &amp; cab details via SMS and WhatsApp.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3 style="margin-bottom: 8px; color: var(--primary-dark);">Enjoy a Safe Journey</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">Our verified chauffeur arrives on time at your doorstep. Track your ride live with 24×7 support throughout India.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title-decorated">What Our Travellers Say</h2>
+        <p>Rated 4.8★ by 10,000+ happy families, solo travellers, and corporate clients</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p>"Booked an Innova Crysta for our 5-day Himachal family trip from Delhi. The cab was spotless and our driver knew every mountain route safely."</p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar">RS</div>
+            <div>
+              <strong style="display: block; color: var(--primary-dark); font-size: 0.95rem;">Rohit Sharma</strong>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">New Delhi • Himachal Tour</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p>"Super punctual 4 AM airport pickup in Mumbai! Transparent pricing with zero hidden charges and instant GST invoice."</p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar">AP</div>
+            <div>
+              <strong style="display: block; color: var(--primary-dark); font-size: 0.95rem;">Ananya Patel</strong>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Mumbai • Airport Transfer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p>"We booked the Golden Triangle package for our parents. Everything from Agra to Jaipur sightseeing was handled smoothly."</p>
+          </div>
+          <div class="reviewer">
+            <div class="reviewer-avatar">VK</div>
+            <div>
+              <strong style="display: block; color: var(--primary-dark); font-size: 0.95rem;">Vikram Kulkarni</strong>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Bengaluru • Golden Triangle</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Frequently Asked Questions -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title-decorated">Frequently Asked Questions</h2>
+        <p>Quick answers about cab fares, driver allowance, and tour bookings</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-question">Are there any hidden charges in outstation cab fares? <span>+</span></button>
+          <div class="faq-answer">No! All per-km rates, driver allowance, and GST are shown clearly before you confirm. Toll, state border tax, and parking are billed as per actual receipts.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">Can I book a one-way cab between two cities? <span>+</span></button>
+          <div class="faq-answer">Yes, we offer affordable one-way drops across 500+ routes including Delhi-Agra, Delhi-Jaipur, Mumbai-Pune, Bengaluru-Mysuru, and more.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">When will I receive my driver and cab details? <span>+</span></button>
+          <div class="faq-answer">You will receive verified driver name, mobile number, and vehicle registration number via SMS and WhatsApp at least 2 hours before pickup.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question">Can I customize a tour package itinerary? <span>+</span></button>
+          <div class="faq-answer">Absolutely! Our 24×7 travel desk can tailor hotel categories, sightseeing stops, and vehicle type (Sedan, Innova, or Tempo Traveller) to match your plan.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="color: #fff; margin-bottom: 14px;">
+            <svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M4 26L14 10L22 22L28 14L36 26H4Z" fill="#ffffff"/>
+              <path d="M12 26L19 15L26 26H12Z" fill="#f97316"/>
+            </svg>
+            <span>TravelCab<span class="logo-sub">India</span></span>
+          </a>
+          <p style="font-size: 0.9rem; line-height: 1.7;">
+            India's trusted pan-India cab and tour travel partner. Serving 500+ cities with verified drivers, clean vehicles, and 24×7 support.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="fleet.html">Cab Fleet</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="book.html">Book a Cab</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="destinations.html">Cities We Cover</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>24×7 Support</h4>
+          <ul>
+            <li>📞 +91 98765 43210</li>
+            <li>✉️ support@travelcabindia.in</li>
+            <li>📍 Connaught Place, New Delhi, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 TravelCab India. All rights reserved.</span>
+        <span>Safe • Reliable • Pan India Coverage</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Package Details Modal -->
+  <div class="modal-backdrop" id="package-modal">
+    <div class="modal-box" style="max-width: 520px;">
+      <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+      <span class="spec-tag" style="margin-bottom: 10px; display: inline-block;">Package Highlights</span>
+      <h2 id="pkg-modal-title" style="color: var(--primary-dark); margin-bottom: 4px;">Tour Package</h2>
+      <p id="pkg-modal-route" style="color: var(--accent); font-weight: 700; font-size: 0.92rem; margin-bottom: 14px;"></p>
+      <p id="pkg-modal-desc" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.65; margin-bottom: 22px;"></p>
+      <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 16px; border-top: 1px solid var(--border-light);">
+        <div>
+          <span style="font-size: 0.8rem; color: var(--text-muted); display: block;">Starting Price</span>
+          <strong id="pkg-modal-price" style="font-size: 1.5rem; color: var(--accent);"></strong>
+        </div>
+        <a href="book.html" id="pkg-modal-book" class="btn btn-primary btn-pill">Book This Package →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="modal-backdrop" id="login-modal">
+    <div class="modal-box">
+      <button class="modal-close" data-close-modal aria-label="Close">✕</button>
+      <h2 style="margin-bottom: 6px; color: var(--primary-dark);">Welcome to TravelCab India</h2>
+      <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">Sign in to manage your cab bookings and tour itineraries.</p>
+      <form id="login-form">
+        <div class="form-group" style="margin-bottom: 14px;">
+          <label>Mobile Number or Email</label>
+          <input type="text" class="form-control" placeholder="e.g. +91 98765 43210" required />
+        </div>
+        <div class="form-group" style="margin-bottom: 20px;">
+          <label>Password / OTP</label>
+          <input type="password" class="form-control" placeholder="Enter password" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Login Now</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
