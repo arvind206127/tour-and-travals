@@ -2418,7 +2418,30 @@ section {
   .hero {
     min-height: auto;
     display: block;
-    padding: 34px 0 88px;
+    background: #062836;
+    padding: 200px 0 84px;
+  }
+
+  .hero-slideshow {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    height: 245px;
+  }
+
+  .hero-slide {
+    background-position: center center;
+    transform: none;
+  }
+
+  .hero-overlay {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    height: 248px;
+    background: linear-gradient(180deg, rgba(6, 40, 54, 0.12) 0%, rgba(6, 40, 54, 0.72) 72%, #062836 100%);
   }
 
   .hero-content h1 {
@@ -2482,7 +2505,8 @@ section {
   .inner-hero {
     min-height: auto;
     display: block;
-    padding: 34px 0 48px;
+    background: #062836;
+    padding: 32px 0 48px;
   }
 
   .inner-hero-img-wrap {
